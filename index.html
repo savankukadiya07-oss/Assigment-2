@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bouncing Name Circle</title>
+  <style>
+    body {
+      background-color: black;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 1000px;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    h2 {
+      margin-bottom: 30px;
+      color: #333;
+    }
+
+    #circle {
+      width: 300px;
+      height: 300px;
+      background-color: #4CAF50;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: bold;
+      font-size: 16px;
+      animation: bounce 2s ease-in-out infinite;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    @keyframes bounce {
+      0%, 100% {
+        transform: translateY(-150px);
+      }
+      50% {
+        transform: translateY(0);
+      
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Bouncing Circle with Name</h2>
+
+  <div id="circle">
+   Name:Kukadiya Savan D.<br>En.No.:- 240905040042
+  </div>
+
+</body>
+</html>
